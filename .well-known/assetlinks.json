@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.avhevh123debug.jeongbinworld",
+        "sha256_cert_fingerprints": ["90:11:FC:6A:D7:0D:2A:7C:7F:DD:52:E4:3A:9E:A1:55:5F:C4:75:3C:AB:3E:B2:47:B1:0E:F2:84:E8:74:04:F0"]
+      }
+    }]
